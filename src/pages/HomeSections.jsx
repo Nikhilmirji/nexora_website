@@ -11,6 +11,7 @@ import Footer from '@/components/Footer';
 import { Heading } from '@/components/Section';
 import { useContent } from '@/lib/content';
 import { homeEvents, homeSections } from '@/lib/home';
+import { touchOnly, whenQuiet } from '@/lib/touch';
 
 const Team = () => (
   <div id="team">
@@ -39,7 +40,8 @@ function Place({ id, title, height, onNear }) {
 
 /**
  * Everything on the home page below About, downloaded when the visitor starts to scroll. Each section
- * is built when they are about one and a half screens away from it.
+ * is built when they are about one and a half screens away from it. On a phone the next one is already
+ * built whenever the page rests, because building one while a finger moves the page makes it stutter.
  */
 export default function HomeSections({ all }) {
   const { gallery, events, posts, faqs, home } = useContent();
@@ -56,6 +58,12 @@ export default function HomeSections({ all }) {
     contact: ['Contact Us', 900, <><Contact /><Footer /></>],
   };
   const sections = homeSections(home).filter((id) => known[id]).map((id) => [id, ...known[id]]);
+
+  const ready = all || built >= sections.length;
+  useEffect(() => {
+    if (ready || !touchOnly()) return;
+    return whenQuiet(() => startTransition(() => setBuilt(built + 1)), 200);
+  }, [ready, built]);
 
   // A section is never built before the ones above it, so the page does not jump when scrolling up.
   return sections.map(([id, title, height, section], i) => (

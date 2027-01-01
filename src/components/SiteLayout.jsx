@@ -4,6 +4,7 @@ import { ReactLenis, useLenis } from 'lenis/react';
 import { useContent } from '@/lib/content';
 import { statusOf } from '@/lib/events';
 import { positions } from '@/lib/scroll';
+import { touchOnly } from '@/lib/touch';
 import usePageSeo from '@/lib/usePageSeo';
 import Navbar from './Navbar';
 import PreviewBar from './PreviewBar';
@@ -23,6 +24,26 @@ class Background extends Component {
   render() {
     return !this.state.broken && <Suspense fallback={null}>{this.props.children}</Suspense>;
   }
+}
+
+/**
+ * Phones scroll by themselves, but Lenis asks to be told of every touch before the page may move, and
+ * the phone waits for its answer. Here it is only told when a finger comes down, so a glide to another
+ * part of the page stops, and nobody waits.
+ */
+function FreeTouch() {
+  const lenis = useLenis();
+  useEffect(() => {
+    const own = lenis?.virtualScroll;
+    if (!own?.onTouchStart || !touchOnly()) return;
+    for (const [name, listener] of [['touchstart', own.onTouchStart], ['touchmove', own.onTouchMove], ['touchend', own.onTouchEnd]]) {
+      own.element.removeEventListener(name, listener, { passive: false });
+    }
+    const down = (e) => { if (!lenis.isStopped && !lenis.isLocked) own.onTouchStart(e); };
+    own.element.addEventListener('touchstart', down, { passive: true });
+    return () => own.element.removeEventListener('touchstart', down);
+  }, [lenis]);
+  return null;
 }
 
 /** New pages open at the top, "#section" links glide there, and Back returns to where you were. */
@@ -78,6 +99,7 @@ export default function SiteLayout({ children }) {
   return (
     <ReactLenis root options={{ lerp: 0.12, smoothWheel: true, prevent: (node) => node.closest?.('[data-lenis-prevent]') }}>
       <ScrollManager />
+      <FreeTouch />
       <div className={`relative min-h-svh w-full bg-bg-dark ${preview ? 'pb-14' : ''}`}>
         <div className="pointer-events-none fixed inset-0 z-0">
           {effect !== 'none' && settings.interactive && (

@@ -3,6 +3,7 @@ import { Mesh, Program, Renderer, Texture, Triangle } from 'ogl';
 import { symbols } from '@/lib/boardArt';
 import { FONT, drawBoard } from '@/lib/drawBoard';
 import { stage } from '@/lib/stage';
+import { isScrolling, touchOnly } from '@/lib/touch';
 
 /**
  * The background of the site: a circuit board like the one in the logo. Between its lines sit the
@@ -13,6 +14,9 @@ import { stage } from '@/lib/stage';
  *
  * At the top of the home page the board is darker, so the logos that float there stand out. It gets
  * its light back bit by bit as the visitor scrolls down.
+ *
+ * On touch screens it draws 30 pictures a second, and none while the page is moving, except at the top
+ * of the home page, where it gets lighter. The board keeps still there, so nothing jumps afterwards.
  */
 const vertex = `
 attribute vec2 uv;
@@ -88,6 +92,7 @@ export default function LivingCircuit({ cool = '#00f0ff', warm = '#facc15', home
 
   useEffect(() => {
     const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const touch = touchOnly();
     let renderer;
     try {
       renderer = new Renderer({ alpha: true, premultipliedAlpha: true, depth: false, dpr: Math.min(window.devicePixelRatio || 1, 1.5) });
@@ -121,7 +126,7 @@ export default function LivingCircuit({ cool = '#00f0ff', warm = '#facc15', home
     };
     const draw = () => {
       uniforms.uTime.value = clock;
-      uniforms.uDrift.value = calm ? 0 : (window.scrollY / tall) * -0.18;
+      uniforms.uDrift.value = calm || touch ? 0 : (window.scrollY / tall) * -0.18;
       // The first screen has only the name of the club. Everywhere else there is more to read.
       uniforms.uQuiet.value = (0.36 + 0.19 * top) * (width < 768 ? 0.6 : 1);
       uniforms.uTop.value = top;
@@ -153,6 +158,10 @@ export default function LivingCircuit({ cool = '#00f0ff', warm = '#facc15', home
 
     const loop = (now) => {
       frame = requestAnimationFrame(loop);
+      if (touch) {
+        if (now - last < 30) return;
+        if (isScrolling() && top < 0.004 && topness() === 0) { last = now; return; }
+      }
       const passed = (now - last) / 1000 || 0;
       last = now;
       if (passed > 0.5 || stage.taken) return; // Just back from another tab, or something covers the whole screen.
@@ -161,7 +170,7 @@ export default function LivingCircuit({ cool = '#00f0ff', warm = '#facc15', home
       // On a slow device a coarser picture keeps it smooth.
       slow += passed;
       if (++beats === 50) {
-        if (slow / beats > 0.024 && renderer.dpr > 0.75) {
+        if (slow / beats > (touch ? 0.045 : 0.024) && renderer.dpr > 0.75) {
           renderer.dpr = Math.max(0.75, renderer.dpr * 0.7);
           renderer.setSize(width, tall);
           paint();

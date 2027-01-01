@@ -128,7 +128,7 @@ export default function Navbar({ liveNow }) {
         transition={{ duration: 0.8, ease: 'easeOut' }}
         className="fixed inset-x-4 top-4 z-50 lg:hidden"
       >
-        <div className={`flex items-center justify-between rounded-2xl border px-4 py-2.5 backdrop-blur-2xl transition-colors duration-500 ${
+        <div className={`flex items-center justify-between rounded-2xl border px-4 py-2.5 menu-bar backdrop-blur-2xl transition-colors duration-500 ${
           scrolled || open ? 'border-white/[0.08] bg-[rgba(8,8,28,0.9)]' : 'border-white/[0.06] bg-[rgba(8,8,28,0.5)]'
         }`}
         >
