@@ -1,0 +1,1298 @@
+{
+  "updatedAt": "2026-12-29T17:09:52.010Z",
+  "settings": {
+    "subtitle": "Vibe Coding Club of NMIT",
+    "prompts": [
+      "build me a hackathon in 24 hours",
+      "turn this idea into an app before lunch",
+      "fix the bug, keep the vibe",
+      "teach a first-year to ship on day one"
+    ],
+    "about": "Nexora is the Vibe Coding Club of NMIT — a community where coding meets creativity. We believe in building cool things, learning by doing, and vibing together. Whether you're a beginner or a seasoned developer, all branches and skill levels are welcome. Our mission is simple: make tech fun, accessible, and collaborative.",
+    "interactive": true,
+    "socials": [
+      {
+        "id": "instagram",
+        "kind": "instagram",
+        "url": "https://www.instagram.com/nexora.nmit"
+      },
+      {
+        "id": "linkedin",
+        "kind": "linkedin",
+        "url": "https://www.linkedin.com/in/nexora-nmit-88953a39b"
+      },
+      {
+        "id": "twitter",
+        "kind": "twitter",
+        "url": "https://x.com/NexoraNmit"
+      },
+      {
+        "id": "aa507838f9",
+        "kind": "email",
+        "url": "mailto:nexora@nmit.ac.in"
+      }
+    ]
+  },
+  "home": {
+    "eventsAfter": "gallery",
+    "order": []
+  },
+  "people": {
+    "founding": [
+      {
+        "id": "nalini",
+        "name": "Dr. Nalini N.",
+        "role": "Professor, Dept. of CSE, NMIT",
+        "photo": {
+          "url": "/assets/nalinin.jpeg",
+          "publicId": "",
+          "width": 175,
+          "height": 175,
+          "alt": ""
+        },
+        "links": {
+          "linkedin": "",
+          "github": "",
+          "instagram": "",
+          "twitter": "",
+          "portfolio": ""
+        }
+      }
+    ],
+    "advisors": [
+      {
+        "id": "vijaya",
+        "name": "Dr. Vijaya Shetty S",
+        "role": "Professor and Head, Dept. of CSE, NMIT",
+        "photo": {
+          "url": "/assets/vijayashetty.jpeg",
+          "publicId": "",
+          "width": 175,
+          "height": 175,
+          "alt": ""
+        },
+        "links": {
+          "linkedin": "",
+          "github": "",
+          "instagram": "",
+          "twitter": "",
+          "portfolio": ""
+        }
+      },
+      {
+        "id": "sudheer",
+        "name": "Dr. Sudheer Reddy J",
+        "role": "Professor and Director - Curriculum Development and Academics, NDU",
+        "photo": {
+          "url": "/assets/sudheerreddy.jpeg",
+          "publicId": "",
+          "width": 156,
+          "height": 160,
+          "alt": ""
+        },
+        "links": {
+          "linkedin": "",
+          "github": "",
+          "instagram": "",
+          "twitter": "",
+          "portfolio": ""
+        }
+      }
+    ]
+  },
+  "structure": {
+    "domains": [
+      {
+        "id": "tech",
+        "name": "Tech",
+        "icon": "code"
+      },
+      {
+        "id": "operations",
+        "name": "Operations",
+        "icon": "settings"
+      },
+      {
+        "id": "design",
+        "name": "Design",
+        "icon": "palette"
+      },
+      {
+        "id": "content",
+        "name": "Content",
+        "icon": "pen"
+      },
+      {
+        "id": "social-media",
+        "name": "Social Media",
+        "icon": "megaphone"
+      },
+      {
+        "id": "sponsorship",
+        "name": "Sponsorship",
+        "icon": "handshake"
+      }
+    ],
+    "positions": [
+      {
+        "id": "president",
+        "title": "President",
+        "scope": "leadership",
+        "size": "lg",
+        "level": 1
+      },
+      {
+        "id": "vice-president",
+        "title": "Vice President",
+        "scope": "leadership",
+        "size": "lg",
+        "level": 2
+      },
+      {
+        "id": "secretary",
+        "title": "Secretary",
+        "scope": "leadership",
+        "size": "lg",
+        "level": 3
+      },
+      {
+        "id": "club-lead",
+        "title": "Club Lead",
+        "scope": "leadership",
+        "size": "lg",
+        "level": 1
+      },
+      {
+        "id": "club-co-lead",
+        "title": "Co-Lead",
+        "scope": "leadership",
+        "size": "lg",
+        "level": 2
+      },
+      {
+        "id": "general-secretary",
+        "title": "General Secretary",
+        "scope": "leadership",
+        "size": "lg",
+        "level": 3
+      },
+      {
+        "id": "lead",
+        "title": "Lead",
+        "scope": "domain",
+        "size": "lg",
+        "level": 1
+      },
+      {
+        "id": "co-lead",
+        "title": "Co-Lead",
+        "scope": "domain",
+        "size": "md",
+        "level": 2
+      },
+      {
+        "id": "mentor",
+        "title": "Mentor",
+        "scope": "domain",
+        "size": "sm",
+        "level": 3
+      },
+      {
+        "id": "member",
+        "title": "Member",
+        "scope": "domain",
+        "size": "sm",
+        "level": 4
+      },
+      {
+        "id": "club-mentor",
+        "title": "Club Mentor",
+        "scope": "support",
+        "size": "sm",
+        "level": 1
+      }
+    ]
+  },
+  "teams": [
+    {
+      "id": "team-2026",
+      "label": "2026-27",
+      "published": true,
+      "members": [
+        {
+          "id": "m26-spoorthi",
+          "name": "Spoorthi MG",
+          "positionId": "president",
+          "domainId": "",
+          "title": "",
+          "photo": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798559878/nexora/members/2026-27-president-spoorthi-mg-dc784baf4f.jpg",
+            "publicId": "nexora/members/2026-27-president-spoorthi-mg-dc784baf4f",
+            "width": 673,
+            "height": 842,
+            "alt": ""
+          },
+          "links": {
+            "linkedin": "https://www.linkedin.com/in/spoorthi-mg-18937134b/",
+            "github": "https://github.com/Spoorthi1112006",
+            "instagram": "https://www.instagram.com/_.spoooo._/",
+            "twitter": "",
+            "portfolio": ""
+          }
+        },
+        {
+          "id": "m26-soham",
+          "name": "Soham Suganawar",
+          "positionId": "vice-president",
+          "domainId": "",
+          "title": "",
+          "photo": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798559878/nexora/members/2026-27-vice-president-soham-suganawar-2e9b22bc48.jpg",
+            "publicId": "nexora/members/2026-27-vice-president-soham-suganawar-2e9b22bc48",
+            "width": 476,
+            "height": 595,
+            "alt": ""
+          },
+          "links": {
+            "linkedin": "",
+            "github": "",
+            "instagram": "https://www.instagram.com/soham_suganawar05/",
+            "twitter": "",
+            "portfolio": ""
+          }
+        },
+        {
+          "id": "m26-nishita",
+          "name": "Nishita Shenoy",
+          "positionId": "general-secretary",
+          "domainId": "",
+          "title": "",
+          "photo": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798559878/nexora/members/2026-27-general-secretary-nishita-shenoy-544047d893.jpg",
+            "publicId": "nexora/members/2026-27-general-secretary-nishita-shenoy-544047d893",
+            "width": 960,
+            "height": 1200,
+            "alt": ""
+          },
+          "links": {
+            "linkedin": "https://www.linkedin.com/in/nishita-shenoy-a73ab4335/",
+            "github": "https://github.com/nishita-shenoy",
+            "instagram": "https://www.instagram.com/_nishita.shenoy_/",
+            "twitter": "",
+            "portfolio": ""
+          }
+        },
+        {
+          "id": "m26-rudraksh",
+          "name": "Rudraksh Gajendra Shende",
+          "positionId": "club-mentor",
+          "domainId": "",
+          "title": "Mentor",
+          "photo": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798559878/nexora/members/2026-27-mentor-rudraksh-gajendra-shende-b525baa721.jpg",
+            "publicId": "nexora/members/2026-27-mentor-rudraksh-gajendra-shende-b525baa721",
+            "width": 496,
+            "height": 621,
+            "alt": ""
+          },
+          "links": {
+            "linkedin": "https://www.linkedin.com/in/rudraksh-s-a02800314/",
+            "github": "https://github.com/HyperRudy",
+            "instagram": "https://www.instagram.com/ydurrepyh/",
+            "twitter": "",
+            "portfolio": "https://rudyhacx.vercel.app/"
+          }
+        },
+        {
+          "id": "m26-patil-aryan",
+          "name": "Patil Aryan",
+          "positionId": "club-mentor",
+          "domainId": "",
+          "title": "Mentor",
+          "photo": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798515670/nexora/members/2025-26-co-lead-patil-aryan-3653c45ee0.jpg",
+            "publicId": "nexora/members/2025-26-co-lead-patil-aryan-3653c45ee0",
+            "width": 640,
+            "height": 800,
+            "alt": ""
+          },
+          "links": {
+            "linkedin": "https://www.linkedin.com/in/patil-aryan-1410322b0/",
+            "github": "https://github.com/patilaryan108",
+            "instagram": "https://www.instagram.com/aka.ganesh108/",
+            "twitter": "",
+            "portfolio": "https://patil-aryan-portfolio.vercel.app/"
+          }
+        },
+        {
+          "id": "m26-niranjan",
+          "name": "Niranjan Chennakrishnasrinivasan",
+          "positionId": "club-mentor",
+          "domainId": "",
+          "title": "Mentor",
+          "photo": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798515671/nexora/members/2025-26-general-secretary-niranjan-7ea527a25e.jpg",
+            "publicId": "nexora/members/2025-26-general-secretary-niranjan-7ea527a25e",
+            "width": 720,
+            "height": 900,
+            "alt": ""
+          },
+          "links": {
+            "linkedin": "https://www.linkedin.com/in/niranjan-chennakrishnasrinivasan-499063299/",
+            "github": "",
+            "instagram": "https://www.instagram.com/the_dragonaut/",
+            "twitter": "",
+            "portfolio": ""
+          }
+        },
+        {
+          "id": "m26-gurucharan",
+          "name": "Gurucharan M.",
+          "positionId": "club-mentor",
+          "domainId": "",
+          "title": "Tech Mentor",
+          "photo": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798559878/nexora/members/2026-27-tech-mentor-gurucharan-m-350dad73ce.jpg",
+            "publicId": "nexora/members/2026-27-tech-mentor-gurucharan-m-350dad73ce",
+            "width": 960,
+            "height": 1200,
+            "alt": ""
+          },
+          "links": {
+            "linkedin": "https://www.linkedin.com/in/mgurucharan/",
+            "github": "https://github.com/MGurucharan",
+            "instagram": "https://www.instagram.com/guru.ch05/",
+            "twitter": "",
+            "portfolio": ""
+          }
+        },
+        {
+          "id": "m26-nikhil",
+          "name": "Nikhil Mirji",
+          "positionId": "club-mentor",
+          "domainId": "",
+          "title": "Operations Mentor",
+          "photo": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798515672/nexora/members/2025-26-operations-lead-nikhil-mirji-80eea9c725.jpg",
+            "publicId": "nexora/members/2025-26-operations-lead-nikhil-mirji-80eea9c725",
+            "width": 640,
+            "height": 800,
+            "alt": ""
+          },
+          "links": {
+            "linkedin": "https://www.linkedin.com/in/nikhil-mirji/",
+            "github": "https://github.com/nikhilcodes147",
+            "instagram": "https://www.instagram.com/star_guy_nikhil/",
+            "twitter": "",
+            "portfolio": ""
+          }
+        },
+        {
+          "id": "m26-dhananjaya",
+          "name": "Dhananjaya K",
+          "positionId": "club-mentor",
+          "domainId": "",
+          "title": "Design Mentor",
+          "photo": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798515670/nexora/members/2025-26-design-lead-dhananjaya-2d145fe686.jpg",
+            "publicId": "nexora/members/2025-26-design-lead-dhananjaya-2d145fe686",
+            "width": 900,
+            "height": 1125,
+            "alt": ""
+          },
+          "links": {
+            "linkedin": "https://www.linkedin.com/in/dhananjaya-k-981452355",
+            "github": "https://github.com/theDjay2529",
+            "instagram": "https://www.instagram.com/djay.in",
+            "twitter": "",
+            "portfolio": ""
+          }
+        },
+        {
+          "id": "m26-prathamesh",
+          "name": "Prathamesh D M",
+          "positionId": "club-mentor",
+          "domainId": "",
+          "title": "Social Media Mentor",
+          "photo": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798515673/nexora/members/2025-26-social-media-lead-prathamesh-800042ac56.jpg",
+            "publicId": "nexora/members/2025-26-social-media-lead-prathamesh-800042ac56",
+            "width": 1000,
+            "height": 1250,
+            "alt": ""
+          },
+          "links": {
+            "linkedin": "https://in.linkedin.com/in/prathamesh-dayanand-meghannavar-b78980348",
+            "github": "",
+            "instagram": "https://www.instagram.com/prathamesh_165/",
+            "twitter": "",
+            "portfolio": ""
+          }
+        },
+        {
+          "id": "m26-rudransh",
+          "name": "Rudransh Karan",
+          "positionId": "club-mentor",
+          "domainId": "",
+          "title": "Sponsorship Mentor",
+          "photo": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798515673/nexora/members/2025-26-sponsorship-lead-rudransh-karan-06ad99bc73.jpg",
+            "publicId": "nexora/members/2025-26-sponsorship-lead-rudransh-karan-06ad99bc73",
+            "width": 1000,
+            "height": 1250,
+            "alt": ""
+          },
+          "links": {
+            "linkedin": "https://www.linkedin.com/in/rudransh-karan",
+            "github": "https://github.com/RudranshKaran",
+            "instagram": "https://www.instagram.com/rudranshkaran",
+            "twitter": "https://x.com/rudransh_karan",
+            "portfolio": "https://rudranshkaran.tech/"
+          }
+        },
+        {
+          "id": "m26-kushal",
+          "name": "Kushal Aggarwal",
+          "positionId": "lead",
+          "domainId": "tech",
+          "title": "",
+          "photo": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798559878/nexora/members/2026-27-tech-lead-kushal-aggarwal-418a2b15aa.jpg",
+            "publicId": "nexora/members/2026-27-tech-lead-kushal-aggarwal-418a2b15aa",
+            "width": 770,
+            "height": 962,
+            "alt": ""
+          },
+          "links": {
+            "linkedin": "https://www.linkedin.com/in/kushal-aggarwal-17464a373/",
+            "github": "https://github.com/kushal287",
+            "instagram": "https://www.instagram.com/kushal_agarwal78/",
+            "twitter": "",
+            "portfolio": ""
+          }
+        },
+        {
+          "id": "m26-adithya",
+          "name": "Adithya",
+          "positionId": "co-lead",
+          "domainId": "tech",
+          "title": "",
+          "photo": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798559878/nexora/members/2026-27-tech-co-lead-adithya-de5834ac49.jpg",
+            "publicId": "nexora/members/2026-27-tech-co-lead-adithya-de5834ac49",
+            "width": 960,
+            "height": 1200,
+            "alt": ""
+          },
+          "links": {
+            "linkedin": "https://www.linkedin.com/in/adi140108/",
+            "github": "https://github.com/Adi140108",
+            "instagram": "https://www.instagram.com/adithya_gowda140108/",
+            "twitter": "",
+            "portfolio": ""
+          }
+        },
+        {
+          "id": "m26-junaid",
+          "name": "Junaid",
+          "positionId": "lead",
+          "domainId": "operations",
+          "title": "",
+          "photo": null,
+          "links": {
+            "linkedin": "",
+            "github": "",
+            "instagram": "",
+            "twitter": "",
+            "portfolio": ""
+          }
+        },
+        {
+          "id": "m26-priyanshu",
+          "name": "Priyanshu Kumar",
+          "positionId": "co-lead",
+          "domainId": "operations",
+          "title": "",
+          "photo": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798559878/nexora/members/2026-27-operations-co-lead-priyanshu-kum-3ca5876a05.jpg",
+            "publicId": "nexora/members/2026-27-operations-co-lead-priyanshu-kum-3ca5876a05",
+            "width": 769,
+            "height": 961,
+            "alt": ""
+          },
+          "links": {
+            "linkedin": "https://www.linkedin.com/in/priyanshu-kumar-4572b5334/",
+            "github": "https://github.com/Priyanshu2347",
+            "instagram": "https://www.instagram.com/priyanshu_kumar1237/",
+            "twitter": "",
+            "portfolio": ""
+          }
+        },
+        {
+          "id": "m26-tanush",
+          "name": "Tanush Yadav",
+          "positionId": "co-lead",
+          "domainId": "operations",
+          "title": "",
+          "photo": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798559878/nexora/members/2026-27-operations-co-lead-tanush-yadav-7ddbb115bf.jpg",
+            "publicId": "nexora/members/2026-27-operations-co-lead-tanush-yadav-7ddbb115bf",
+            "width": 960,
+            "height": 1200,
+            "alt": ""
+          },
+          "links": {
+            "linkedin": "https://www.linkedin.com/in/tanush-yadav-1b566435a/",
+            "github": "https://github.com/Tanush2313",
+            "instagram": "https://www.instagram.com/tanushyadavv/",
+            "twitter": "",
+            "portfolio": ""
+          }
+        },
+        {
+          "id": "m26-varshitha",
+          "name": "Kunamaneni Sai Varshitha",
+          "positionId": "lead",
+          "domainId": "design",
+          "title": "",
+          "photo": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798559878/nexora/members/2026-27-design-lead-kunamaneni-sai-varsh-0122c270d0.jpg",
+            "publicId": "nexora/members/2026-27-design-lead-kunamaneni-sai-varsh-0122c270d0",
+            "width": 960,
+            "height": 1200,
+            "alt": ""
+          },
+          "links": {
+            "linkedin": "https://www.linkedin.com/in/varshitha-kunamaneni-52212b382/",
+            "github": "https://github.com/varshithakunamaneni",
+            "instagram": "https://www.instagram.com/varshitha_kunamaneni/",
+            "twitter": "",
+            "portfolio": ""
+          }
+        },
+        {
+          "id": "m26-sameeksha",
+          "name": "Sameeksha B",
+          "positionId": "co-lead",
+          "domainId": "design",
+          "title": "",
+          "photo": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798559878/nexora/members/2026-27-design-co-lead-sameeksha-b-293a7d9f8e.jpg",
+            "publicId": "nexora/members/2026-27-design-co-lead-sameeksha-b-293a7d9f8e",
+            "width": 449,
+            "height": 561,
+            "alt": ""
+          },
+          "links": {
+            "linkedin": "",
+            "github": "",
+            "instagram": "",
+            "twitter": "",
+            "portfolio": ""
+          }
+        },
+        {
+          "id": "m26-navya",
+          "name": "Navya",
+          "positionId": "co-lead",
+          "domainId": "design",
+          "title": "",
+          "photo": null,
+          "links": {
+            "linkedin": "",
+            "github": "",
+            "instagram": "",
+            "twitter": "",
+            "portfolio": ""
+          }
+        },
+        {
+          "id": "m26-deepika",
+          "name": "Deepika Jadhav",
+          "positionId": "lead",
+          "domainId": "content",
+          "title": "",
+          "photo": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798559878/nexora/members/2026-27-content-lead-deepika-jadhav-1bf8f7c205.jpg",
+            "publicId": "nexora/members/2026-27-content-lead-deepika-jadhav-1bf8f7c205",
+            "width": 960,
+            "height": 1200,
+            "alt": ""
+          },
+          "links": {
+            "linkedin": "https://www.linkedin.com/in/deepika-jadhav-25b5b1389/",
+            "github": "https://github.com/djadhav2707",
+            "instagram": "https://www.instagram.com/djadhav_27_7/",
+            "twitter": "",
+            "portfolio": ""
+          }
+        },
+        {
+          "id": "m26-chiranthan",
+          "name": "Chiranthan",
+          "positionId": "lead",
+          "domainId": "social-media",
+          "title": "",
+          "photo": null,
+          "links": {
+            "linkedin": "",
+            "github": "",
+            "instagram": "",
+            "twitter": "",
+            "portfolio": ""
+          }
+        },
+        {
+          "id": "m26-suman",
+          "name": "Suman Raj",
+          "positionId": "co-lead",
+          "domainId": "social-media",
+          "title": "",
+          "photo": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798559878/nexora/members/2026-27-social-media-co-lead-suman-raj-9014e43eba.jpg",
+            "publicId": "nexora/members/2026-27-social-media-co-lead-suman-raj-9014e43eba",
+            "width": 960,
+            "height": 1200,
+            "alt": ""
+          },
+          "links": {
+            "linkedin": "https://www.linkedin.com/in/sumanraj25/",
+            "github": "https://github.com/sumanraj-25",
+            "instagram": "https://www.instagram.com/_sumanraj25_/",
+            "twitter": "",
+            "portfolio": ""
+          }
+        },
+        {
+          "id": "m26-amith",
+          "name": "Amith HV",
+          "positionId": "lead",
+          "domainId": "sponsorship",
+          "title": "",
+          "photo": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798559878/nexora/members/2026-27-sponsorship-lead-amith-hv-caec153880.jpg",
+            "publicId": "nexora/members/2026-27-sponsorship-lead-amith-hv-caec153880",
+            "width": 946,
+            "height": 1182,
+            "alt": ""
+          },
+          "links": {
+            "linkedin": "https://www.linkedin.com/in/amith-hv-053239247/",
+            "github": "https://github.com/amith2005hv",
+            "instagram": "https://www.instagram.com/amithhv287/",
+            "twitter": "",
+            "portfolio": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "team-2025",
+      "label": "2025-26",
+      "published": true,
+      "members": [
+        {
+          "id": "m25-1",
+          "name": "Rudraksh Gajendra Shende",
+          "positionId": "president",
+          "domainId": "",
+          "title": "President",
+          "photo": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798515669/nexora/members/2025-26-club-lead-rudraksh-gajendra-shen-fe722ce837.jpg",
+            "publicId": "nexora/members/2025-26-club-lead-rudraksh-gajendra-shen-fe722ce837",
+            "width": 720,
+            "height": 900,
+            "alt": ""
+          },
+          "links": {
+            "linkedin": "https://www.linkedin.com/in/rudraksh-s-a02800314/",
+            "github": "https://github.com/HyperRudy",
+            "instagram": "https://www.instagram.com/ydurrepyh/",
+            "twitter": "",
+            "portfolio": "https://rudyhacx.vercel.app/"
+          }
+        },
+        {
+          "id": "m25-2",
+          "name": "Patil Aryan",
+          "positionId": "vice-president",
+          "domainId": "",
+          "title": "Vice President",
+          "photo": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798515670/nexora/members/2025-26-co-lead-patil-aryan-3653c45ee0.jpg",
+            "publicId": "nexora/members/2025-26-co-lead-patil-aryan-3653c45ee0",
+            "width": 640,
+            "height": 800,
+            "alt": ""
+          },
+          "links": {
+            "linkedin": "https://www.linkedin.com/in/patil-aryan-1410322b0/",
+            "github": "https://github.com/patilaryan108",
+            "instagram": "https://www.instagram.com/aka.ganesh108/",
+            "twitter": "",
+            "portfolio": "https://patil-aryan-portfolio.vercel.app/"
+          }
+        },
+        {
+          "id": "m25-3",
+          "name": "Niranjan Chennakrishnasrinivasan",
+          "positionId": "general-secretary",
+          "domainId": "",
+          "title": "",
+          "photo": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798515671/nexora/members/2025-26-general-secretary-niranjan-7ea527a25e.jpg",
+            "publicId": "nexora/members/2025-26-general-secretary-niranjan-7ea527a25e",
+            "width": 720,
+            "height": 900,
+            "alt": ""
+          },
+          "links": {
+            "linkedin": "https://www.linkedin.com/in/niranjan-chennakrishnasrinivasan-499063299/",
+            "github": "",
+            "instagram": "https://www.instagram.com/the_dragonaut/",
+            "twitter": "",
+            "portfolio": ""
+          }
+        },
+        {
+          "id": "m25-4",
+          "name": "Gurucharan M.",
+          "positionId": "lead",
+          "domainId": "tech",
+          "title": "",
+          "photo": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798515674/nexora/members/2025-26-tech-lead-gurucharan-6890926853.jpg",
+            "publicId": "nexora/members/2025-26-tech-lead-gurucharan-6890926853",
+            "width": 440,
+            "height": 550,
+            "alt": ""
+          },
+          "links": {
+            "linkedin": "https://www.linkedin.com/in/mgurucharan/",
+            "github": "https://github.com/MGurucharan",
+            "instagram": "https://www.instagram.com/guru.ch05/",
+            "twitter": "",
+            "portfolio": ""
+          }
+        },
+        {
+          "id": "m25-5",
+          "name": "Nikhil Mirji",
+          "positionId": "lead",
+          "domainId": "operations",
+          "title": "",
+          "photo": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798515672/nexora/members/2025-26-operations-lead-nikhil-mirji-80eea9c725.jpg",
+            "publicId": "nexora/members/2025-26-operations-lead-nikhil-mirji-80eea9c725",
+            "width": 640,
+            "height": 800,
+            "alt": ""
+          },
+          "links": {
+            "linkedin": "https://www.linkedin.com/in/nikhil-mirji/",
+            "github": "https://github.com/nikhilcodes147",
+            "instagram": "https://www.instagram.com/star_guy_nikhil/",
+            "twitter": "",
+            "portfolio": ""
+          }
+        },
+        {
+          "id": "m25-6",
+          "name": "Dhananjaya K",
+          "positionId": "lead",
+          "domainId": "design",
+          "title": "",
+          "photo": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798515670/nexora/members/2025-26-design-lead-dhananjaya-2d145fe686.jpg",
+            "publicId": "nexora/members/2025-26-design-lead-dhananjaya-2d145fe686",
+            "width": 900,
+            "height": 1125,
+            "alt": ""
+          },
+          "links": {
+            "linkedin": "https://www.linkedin.com/in/dhananjaya-k-981452355",
+            "github": "https://github.com/theDjay2529",
+            "instagram": "https://www.instagram.com/djay.in",
+            "twitter": "",
+            "portfolio": ""
+          }
+        },
+        {
+          "id": "m25-7",
+          "name": "Prathamesh D M",
+          "positionId": "lead",
+          "domainId": "social-media",
+          "title": "",
+          "photo": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798515673/nexora/members/2025-26-social-media-lead-prathamesh-800042ac56.jpg",
+            "publicId": "nexora/members/2025-26-social-media-lead-prathamesh-800042ac56",
+            "width": 1000,
+            "height": 1250,
+            "alt": ""
+          },
+          "links": {
+            "linkedin": "https://in.linkedin.com/in/prathamesh-dayanand-meghannavar-b78980348",
+            "github": "",
+            "instagram": "https://www.instagram.com/prathamesh_165/",
+            "twitter": "",
+            "portfolio": ""
+          }
+        },
+        {
+          "id": "m25-8",
+          "name": "Rudransh Karan",
+          "positionId": "lead",
+          "domainId": "sponsorship",
+          "title": "",
+          "photo": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798515673/nexora/members/2025-26-sponsorship-lead-rudransh-karan-06ad99bc73.jpg",
+            "publicId": "nexora/members/2025-26-sponsorship-lead-rudransh-karan-06ad99bc73",
+            "width": 1000,
+            "height": 1250,
+            "alt": ""
+          },
+          "links": {
+            "linkedin": "https://www.linkedin.com/in/rudransh-karan",
+            "github": "https://github.com/RudranshKaran",
+            "instagram": "https://www.instagram.com/rudranshkaran",
+            "twitter": "https://x.com/rudransh_karan",
+            "portfolio": "https://rudranshkaran.tech/"
+          }
+        }
+      ]
+    }
+  ],
+  "gallery": [
+    {
+      "id": "highlights",
+      "title": "Event Highlights",
+      "slug": "event-highlights",
+      "date": "",
+      "description": "Moments from Nexora sessions and events.",
+      "published": true,
+      "photos": [
+        {
+          "id": "hl-1",
+          "image": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798515675/nexora/gallery/highlight-1-497acd5c11.jpg",
+            "publicId": "nexora/gallery/highlight-1-497acd5c11",
+            "width": 1280,
+            "height": 720,
+            "alt": ""
+          },
+          "caption": "",
+          "featured": true
+        },
+        {
+          "id": "hl-2",
+          "image": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798515676/nexora/gallery/highlight-2-583727d571.jpg",
+            "publicId": "nexora/gallery/highlight-2-583727d571",
+            "width": 1280,
+            "height": 720,
+            "alt": ""
+          },
+          "caption": "",
+          "featured": true
+        },
+        {
+          "id": "hl-3",
+          "image": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798515676/nexora/gallery/highlight-3-00cc56059d.jpg",
+            "publicId": "nexora/gallery/highlight-3-00cc56059d",
+            "width": 1280,
+            "height": 720,
+            "alt": ""
+          },
+          "caption": "",
+          "featured": true
+        },
+        {
+          "id": "hl-4",
+          "image": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798515677/nexora/gallery/highlight-4-66db210a71.jpg",
+            "publicId": "nexora/gallery/highlight-4-66db210a71",
+            "width": 1280,
+            "height": 720,
+            "alt": ""
+          },
+          "caption": "",
+          "featured": true
+        },
+        {
+          "id": "hl-5",
+          "image": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798515678/nexora/gallery/highlight-5-f1a8862600.jpg",
+            "publicId": "nexora/gallery/highlight-5-f1a8862600",
+            "width": 1280,
+            "height": 720,
+            "alt": ""
+          },
+          "caption": "",
+          "featured": true
+        },
+        {
+          "id": "hl-6",
+          "image": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798515679/nexora/gallery/highlight-6-3884137606.jpg",
+            "publicId": "nexora/gallery/highlight-6-3884137606",
+            "width": 1280,
+            "height": 720,
+            "alt": ""
+          },
+          "caption": "",
+          "featured": true
+        },
+        {
+          "id": "hl-7",
+          "image": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798515680/nexora/gallery/highlight-7-28acc6238c.jpg",
+            "publicId": "nexora/gallery/highlight-7-28acc6238c",
+            "width": 1117,
+            "height": 605,
+            "alt": ""
+          },
+          "caption": "",
+          "featured": true
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "vibeathon-2026",
+      "name": "VIBE-A-THON 2026",
+      "slug": "vibeathon-2026",
+      "tagline": "Where imagination meets execution",
+      "summary": "A 24-hour coding marathon where imagination meets execution. Build real-world solutions, collaborate with top talent, and win exciting prizes. Whether you're a seasoned developer or a passionate beginner, this is your chance to showcase your skills.",
+      "badges": [
+        "Hackathon",
+        "24 Hours"
+      ],
+      "published": true,
+      "onHome": false,
+      "startAt": "2026-04-25T14:00",
+      "endAt": "2026-04-26T15:00",
+      "dateText": "25th - 26th April 2026",
+      "venue": "NMIT, Yelahanka",
+      "registerUrl": "https://unstop.com/p/vibe-a-thon-2026-nitte-meenakshi-institute-of-technology-nmit-yelahanka-1663230?rstatus=1",
+      "registerLabel": "Register on Unstop",
+      "registerOpen": true,
+      "finalUrl": "",
+      "finalLabel": "",
+      "finalNote": "",
+      "finalOpen": true,
+      "ownSite": false,
+      "website": "",
+      "showClub": true,
+      "banner": null,
+      "logo": null,
+      "theme": {
+        "accent": "#00f0ff",
+        "second": "#facc15",
+        "effect": "circuit",
+        "layout": "center"
+      },
+      "blocks": [
+        {
+          "id": "prizes",
+          "type": "prizes",
+          "title": "Rewards & Prizes",
+          "intro": "Compete for a massive prize pool and exclusive track rewards! Build something amazing and take home the cash.",
+          "visible": true,
+          "onHome": false,
+          "total": "",
+          "share": true,
+          "terms": "",
+          "items": [
+            {
+              "id": "prize-1",
+              "place": "1st Place",
+              "amount": "₹40,000",
+              "winners": 1,
+              "note": "Cash",
+              "tone": "gold"
+            },
+            {
+              "id": "prize-2",
+              "place": "2nd Place",
+              "amount": "₹25,000",
+              "winners": 1,
+              "note": "Cash",
+              "tone": "silver"
+            },
+            {
+              "id": "prize-3",
+              "place": "3rd Place",
+              "amount": "₹15,000",
+              "winners": 1,
+              "note": "Cash",
+              "tone": "bronze"
+            }
+          ]
+        },
+        {
+          "id": "tracks",
+          "type": "tracks",
+          "title": "Track Prizes",
+          "intro": "",
+          "visible": true,
+          "onHome": false,
+          "items": [
+            {
+              "id": "track-1",
+              "title": "Healthcare and Med-Tech",
+              "prize": "₹10,000 cash",
+              "description": "",
+              "icon": "heart"
+            },
+            {
+              "id": "track-2",
+              "title": "Fintech and Financial Inclusion",
+              "prize": "₹10,000 cash",
+              "description": "",
+              "icon": "coins"
+            },
+            {
+              "id": "track-3",
+              "title": "Sustainability and Climate Tech",
+              "prize": "₹10,000 cash",
+              "description": "",
+              "icon": "leaf"
+            },
+            {
+              "id": "track-4",
+              "title": "AI and Automation",
+              "prize": "₹10,000 cash",
+              "description": "",
+              "icon": "cpu"
+            },
+            {
+              "id": "track-5",
+              "title": "Open Innovation",
+              "prize": "₹10,000 cash",
+              "description": "",
+              "icon": "lightbulb"
+            }
+          ]
+        },
+        {
+          "id": "timeline",
+          "type": "timeline",
+          "title": "Event Timeline",
+          "intro": "",
+          "visible": true,
+          "onHome": false,
+          "items": [
+            {
+              "id": "slot-1",
+              "day": "Day 1",
+              "date": "",
+              "time": "02:00–02:30 PM",
+              "title": "Inauguration",
+              "details": "Opening, rules, and instructions"
+            },
+            {
+              "id": "slot-2",
+              "day": "Day 1",
+              "date": "",
+              "time": "02:30–03:00 PM",
+              "title": "Team Preparation",
+              "details": "Seating arrangements and system checks"
+            },
+            {
+              "id": "slot-3",
+              "day": "Day 1",
+              "date": "",
+              "time": "03:00–07:30 PM",
+              "title": "Hackathon Session I",
+              "details": "Start of VIBE-A-THON"
+            },
+            {
+              "id": "slot-4",
+              "day": "Day 1",
+              "date": "",
+              "time": "07:30–08:30 PM",
+              "title": "Dinner Break",
+              "details": ""
+            },
+            {
+              "id": "slot-5",
+              "day": "Day 1",
+              "date": "",
+              "time": "08:30–11:00 PM",
+              "title": "Hackathon Session I (Contd.)",
+              "details": "Continuation of hackathon"
+            },
+            {
+              "id": "slot-6",
+              "day": "Day 1",
+              "date": "",
+              "time": "11:00–11:30 PM",
+              "title": "Midnight Snacks Break",
+              "details": ""
+            },
+            {
+              "id": "slot-7",
+              "day": "Day 1",
+              "date": "",
+              "time": "11:30 PM–06:00 AM",
+              "title": "Hackathon Session I (Contd.)",
+              "details": "Overnight development session"
+            },
+            {
+              "id": "slot-8",
+              "day": "Day 2",
+              "date": "",
+              "time": "06:00–07:00 AM",
+              "title": "Progress Submission I",
+              "details": "Video demonstration submission"
+            },
+            {
+              "id": "slot-9",
+              "day": "Day 2",
+              "date": "",
+              "time": "07:00–08:00 AM",
+              "title": "Evaluation I",
+              "details": "Analysis of submitted videos by judges"
+            },
+            {
+              "id": "slot-10",
+              "day": "Day 2",
+              "date": "",
+              "time": "08:00–08:45 AM",
+              "title": "Breakfast Break",
+              "details": ""
+            },
+            {
+              "id": "slot-11",
+              "day": "Day 2",
+              "date": "",
+              "time": "08:45 AM–12:00 PM",
+              "title": "Hackathon Session II",
+              "details": "Refinement and updates"
+            },
+            {
+              "id": "slot-12",
+              "day": "Day 2",
+              "date": "",
+              "time": "12:00–12:30 PM",
+              "title": "Final Submission",
+              "details": "Uploading final documentation"
+            },
+            {
+              "id": "slot-13",
+              "day": "Day 2",
+              "date": "",
+              "time": "12:30–01:30 PM",
+              "title": "Final Evaluation",
+              "details": "PPT-based evaluation"
+            },
+            {
+              "id": "slot-14",
+              "day": "Day 2",
+              "date": "",
+              "time": "01:30–02:00 PM",
+              "title": "Break",
+              "details": ""
+            },
+            {
+              "id": "slot-15",
+              "day": "Day 2",
+              "date": "",
+              "time": "02:00–02:30 PM",
+              "title": "Results",
+              "details": "Prize distribution"
+            },
+            {
+              "id": "slot-16",
+              "day": "Day 2",
+              "date": "",
+              "time": "02:30–03:00 PM",
+              "title": "Closing Ceremony",
+              "details": "Feedback and photo session"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "posts": [],
+  "sponsors": {
+    "intro": "Interested in sponsoring Nexora? Reach out to us!",
+    "contactLabel": "Become a sponsor",
+    "contacts": [
+      {
+        "id": "d8312de2f6",
+        "name": "Amith HV",
+        "role": "PR & Sponsorship Lead",
+        "phone": "+91 81055 97570"
+      },
+      {
+        "id": "4cf3f8141a",
+        "name": "Soham Suganawar",
+        "role": "Vice President",
+        "phone": "+91 80876 67108"
+      },
+      {
+        "id": "355d139614",
+        "name": "Spoorthi MG",
+        "role": "President",
+        "phone": "+91 63635 77182"
+      }
+    ],
+    "email": "nexora@nmit.ac.in",
+    "tiers": [],
+    "list": [],
+    "documents": [
+      {
+        "id": "bef7375cc1",
+        "title": "Nexora Sponsorship Brochure 2026",
+        "description": "Who we are, what our flagship hackathon Vibe-A-Thon offers, and every sponsorship tier side by side.",
+        "file": {
+          "id": "8fb50944c00bccf338",
+          "name": "Final Nexora Brochure 2026.pdf",
+          "ext": "pdf",
+          "size": 6673060
+        },
+        "cover": {
+          "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798537083/nexora/sponsors/final-nexora-brochure-2026-cover-64eb96de06.jpg",
+          "publicId": "nexora/sponsors/final-nexora-brochure-2026-cover-64eb96de06",
+          "width": 1000,
+          "height": 5078,
+          "alt": ""
+        },
+        "pages": 2,
+        "published": true,
+        "onHome": true
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "What is Vibe Coding?",
+      "answer": "Vibe Coding is a philosophy that blends creativity, collaboration, and fun into the coding process. It's about building cool projects together in a relaxed, energetic environment — no stress, just vibes."
+    },
+    {
+      "id": "faq-2",
+      "question": "Who can join Nexora?",
+      "answer": "Everyone! Nexora is open to all NMIT students regardless of branch, year, or skill level. Whether you've never written a line of code or you're a seasoned developer, you're welcome here."
+    },
+    {
+      "id": "faq-3",
+      "question": "Do I need prior coding experience?",
+      "answer": "Not at all. We have workshops and mentoring sessions designed for absolute beginners. You'll learn by building real projects alongside experienced peers."
+    },
+    {
+      "id": "faq-4",
+      "question": "How is Nexora different from other clubs?",
+      "answer": "We focus on the experience, not just the output. Our events are designed to be fun, inclusive, and hands-on. We value vibes as much as we value code quality."
+    },
+    {
+      "id": "faq-5",
+      "question": "How does recruitment work?",
+      "answer": "Recruitment opens periodically. You'll fill out a form, participate in a casual interaction round, and show us your enthusiasm. No competitive coding tests — we want to see your passion."
+    }
+  ]
+}

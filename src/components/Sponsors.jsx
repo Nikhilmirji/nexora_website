@@ -1,57 +1,66 @@
-import { useRef } from 'react';
-import { motion, useInView } from 'framer-motion';
+import { Link } from 'react-router-dom';
+import { ArrowRight, FileText } from 'lucide-react';
+import { useContent } from '@/lib/content';
+import Pic from './Pic';
+import SponsorButton, { SponsorIntro } from './SponsorContacts';
+import Brochures from './brochure/Brochure';
+import { Heading, Reveal } from './Section';
 
-const sponsors = [
-  { name: 'Sponsor One', logo: '/assets/club_logo.jpeg' },
-  { name: 'Sponsor Two', logo: '/assets/club_logo.jpeg' },
-  { name: 'Sponsor Three', logo: '/assets/club_logo.jpeg' },
-];
-
-const Sponsors = () => {
-  const ref = useRef(null);
-  const isInView = useInView(ref, { once: true, margin: '-100px' });
+/** Logos grouped by sponsor category, in the order the admin set. */
+export function SponsorWall({ large }) {
+  const { sponsors } = useContent();
+  const known = new Set(sponsors.tiers.map((t) => t.id));
+  const groups = [
+    ...sponsors.tiers.map((t) => ({ id: t.id, name: t.name, items: sponsors.list.filter((s) => s.tierId === t.id) })),
+    { id: 'other', name: '', items: sponsors.list.filter((s) => !known.has(s.tierId)) },
+  ].filter((g) => g.items.length);
 
   return (
-    <section id="sponsors" className="relative py-28">
-      <div className="w-full max-w-4xl mx-auto px-6 sm:px-10 lg:px-16" ref={ref}>
-
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          animate={isInView ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.6 }}
-          className="flex flex-col items-center text-center mb-16"
-        >
-          <h2 className="font-[var(--font-heading)] text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-5">
-            Our <span className="text-primary">Sponsors</span>
-          </h2>
-          <div className="w-20 h-1 bg-gradient-to-r from-primary to-accent rounded-full" />
-        </motion.div>
-
-        <div className="w-full max-w-xl mx-auto flex justify-center items-center min-h-[200px]">
-          <motion.div
-            initial={{ opacity: 0, scale: 0.9 }}
-            animate={isInView ? { opacity: 1, scale: 1 } : {}}
-            transition={{ duration: 0.5, delay: 0.2 }}
-            className="glass rounded-xl px-8 py-6 sm:px-12 sm:py-8 flex items-center justify-center max-w-full"
-          >
-            <h3 className="text-2xl sm:text-3xl md:text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-white via-primary to-white animate-pulse tracking-widest uppercase font-[var(--font-heading)] text-center">
-              Coming Soon!
-            </h3>
-          </motion.div>
+    <div className="space-y-12">
+      {groups.map((group) => (
+        <div key={group.id}>
+          {group.name && <h3 className="mb-6 text-center text-lg font-bold text-yellow">{group.name}</h3>}
+          <ul className="flex flex-wrap justify-center gap-5">
+            {group.items.map((s, i) => {
+              const body = (
+                <span className="flex h-full min-h-32 flex-col items-center justify-center gap-3 rounded-2xl border border-white/10 bg-surface px-8 py-6 text-center">
+                  {s.logo ? <Pic image={s.logo} alt={s.name} sizes="220px" className="h-auto max-h-20 w-auto max-w-[200px] !bg-transparent object-contain" /> : <b className="text-xl text-white">{s.name}</b>}
+                  {large && s.about && <span className="max-w-60 text-sm text-text-secondary">{s.about}</span>}
+                </span>
+              );
+              return (
+                <li key={s.id} className="min-w-48">
+                  <Reveal delay={i * 0.06} className="edge h-full rounded-2xl">
+                    {s.url ? <a href={s.url} target="_blank" rel="noopener noreferrer" className="block h-full">{body}</a> : body}
+                  </Reveal>
+                </li>
+              );
+            })}
+          </ul>
         </div>
+      ))}
+    </div>
+  );
+}
 
-        <motion.p
-          initial={{ opacity: 0 }}
-          animate={isInView ? { opacity: 1 } : {}}
-          transition={{ duration: 0.6, delay: 0.6 }}
-          className="text-center text-text-dim text-sm mt-12"
-        >
-          Interested in sponsoring Nexora? Reach out to us!
-        </motion.p>
-
+export default function Sponsors() {
+  const { sponsors } = useContent();
+  const has = sponsors.list.length > 0;
+  const brochures = sponsors.documents.filter((d) => d.onHome);
+  return (
+    <section id="sponsors" className="shell py-16">
+      <Heading title="Our Sponsors" />
+      {has ? <SponsorWall /> : (
+        <Reveal className="mx-auto w-fit max-w-full rounded-2xl border border-white/10 bg-surface/90 px-10 py-8 text-center">
+          <p className="bg-gradient-to-r from-white via-primary to-white bg-clip-text text-3xl font-bold text-transparent sm:text-4xl">Coming soon!</p>
+        </Reveal>
+      )}
+      <SponsorIntro className="mt-14" />
+      {brochures.length > 0 && <div className="mt-8"><Brochures documents={brochures} /></div>}
+      <div className={`flex flex-wrap justify-center gap-3 ${brochures.length ? 'mt-10' : 'mt-7'}`}>
+        <SponsorButton />
+        {(sponsors.tiers.length > 0 || sponsors.documents.length > 0) && <Link to="/sponsors" className="btn btn-ghost"><FileText size={17} /> See sponsorship options <ArrowRight size={17} /></Link>}
       </div>
     </section>
   );
-};
-
-export default Sponsors;
+}

@@ -5,7 +5,7 @@ import reactRefresh from 'eslint-plugin-react-refresh'
 import { defineConfig, globalIgnores } from 'eslint/config'
 
 export default defineConfig([
-  globalIgnores(['dist']),
+  globalIgnores(['dist', 'data', 'current-images', '.vercel']),
   {
     files: ['**/*.{js,jsx}'],
     extends: [
@@ -23,7 +23,13 @@ export default defineConfig([
       },
     },
     rules: {
-      'no-unused-vars': ['error', { varsIgnorePattern: '^[A-Z_]' }],
+      'no-unused-vars': ['error', { varsIgnorePattern: '^([A-Z_]|motion$)', argsIgnorePattern: '^[A-Z_]', ignoreRestSiblings: true }],
+      // Small helpers live beside the components that use them.
+      'react-refresh/only-export-components': 'off',
     },
+  },
+  {
+    files: ['server/**/*.js', 'vite.config.js'],
+    languageOptions: { globals: globals.node },
   },
 ])

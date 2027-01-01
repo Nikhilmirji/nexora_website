@@ -9,6 +9,7 @@ lerna-debug.log*
 
 node_modules
 dist
+.vercel
 dist-ssr
 *.local
 
@@ -22,3 +23,21 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Secrets and live site data (never commit)
+.env
+.env.*
+!.env.example
+data/
+
+# Firebase private keys and logs
+*firebase-adminsdk*.json
+firebase-key.json
+.firebase/
+firebase-debug.log
+firestore-debug.log
+
+# Untouched member photos: some carry the place where they were taken
+current-images/*/originals/
+# The new team's photos in full size. The site uses the ones in Cloudinary
+current-images/core-members-2026-27/
