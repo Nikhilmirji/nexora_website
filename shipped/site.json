@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T17:09:52.010Z",
+  "updatedAt": "2027-01-01T08:58:06.811Z",
   "settings": {
     "subtitle": "Vibe Coding Club of NMIT",
     "prompts": [
@@ -9,17 +9,21 @@
       "teach a first-year to ship on day one"
     ],
     "about": "Nexora is the Vibe Coding Club of NMIT — a community where coding meets creativity. We believe in building cool things, learning by doing, and vibing together. Whether you're a beginner or a seasoned developer, all branches and skill levels are welcome. Our mission is simple: make tech fun, accessible, and collaborative.",
+    "eventNote": {
+      "title": "",
+      "text": ""
+    },
     "interactive": true,
     "socials": [
       {
         "id": "instagram",
         "kind": "instagram",
-        "url": "https://www.instagram.com/nexora.nmit"
+        "url": "https://www.instagram.com/nexora_nmit/"
       },
       {
         "id": "linkedin",
         "kind": "linkedin",
-        "url": "https://www.linkedin.com/in/nexora-nmit-88953a39b"
+        "url": "https://www.linkedin.com/company/nexora-nmit/"
       },
       {
         "id": "twitter",
@@ -31,7 +35,12 @@
         "kind": "email",
         "url": "mailto:nexora@nmit.ac.in"
       }
-    ]
+    ],
+    "search": {
+      "title": "",
+      "description": "",
+      "google": ""
+    }
   },
   "home": {
     "eventsAfter": "gallery",
@@ -971,13 +980,20 @@
       ],
       "published": true,
       "onHome": false,
-      "startAt": "2026-04-25T14:00",
-      "endAt": "2026-04-26T15:00",
-      "dateText": "25th - 26th April 2026",
+      "homeCover": true,
+      "startAt": "2026-05-02T16:00",
+      "endAt": "2026-05-03T16:00",
+      "timer": {
+        "on": true,
+        "endAt": "",
+        "title": "",
+        "home": ""
+      },
+      "dateText": "2nd - 3rd May 2026",
       "venue": "NMIT, Yelahanka",
       "registerUrl": "https://unstop.com/p/vibe-a-thon-2026-nitte-meenakshi-institute-of-technology-nmit-yelahanka-1663230?rstatus=1",
       "registerLabel": "Register on Unstop",
-      "registerOpen": true,
+      "registerOpen": false,
       "finalUrl": "",
       "finalLabel": "",
       "finalNote": "",
@@ -1088,129 +1104,118 @@
               "id": "slot-1",
               "day": "Day 1",
               "date": "",
-              "time": "02:00–02:30 PM",
+              "time": "04:00–04:30 PM",
               "title": "Inauguration",
-              "details": "Opening, rules, and instructions"
+              "details": "Opening, rules, and instructions",
+              "icon": ""
             },
             {
               "id": "slot-2",
               "day": "Day 1",
               "date": "",
-              "time": "02:30–03:00 PM",
+              "time": "04:30–05:00 PM",
               "title": "Team Preparation",
-              "details": "Seating arrangements and system checks"
+              "details": "Seating arrangements and system checks",
+              "icon": ""
             },
             {
               "id": "slot-3",
               "day": "Day 1",
               "date": "",
-              "time": "03:00–07:30 PM",
+              "time": "05:00–08:00 PM",
               "title": "Hackathon Session I",
-              "details": "Start of VIBE-A-THON"
+              "details": "Start of VIBE-A-THON",
+              "icon": ""
             },
             {
               "id": "slot-4",
               "day": "Day 1",
               "date": "",
-              "time": "07:30–08:30 PM",
+              "time": "08:00–09:00 PM",
               "title": "Dinner Break",
-              "details": ""
+              "details": "Dinner for everyone",
+              "icon": ""
             },
             {
               "id": "slot-5",
               "day": "Day 1",
               "date": "",
-              "time": "08:30–11:00 PM",
+              "time": "09:00 PM–08:30 AM",
               "title": "Hackathon Session I (Contd.)",
-              "details": "Continuation of hackathon"
+              "details": "Continuation of the hackathon",
+              "icon": ""
             },
             {
               "id": "slot-6",
-              "day": "Day 1",
+              "day": "Day 2",
               "date": "",
-              "time": "11:00–11:30 PM",
-              "title": "Midnight Snacks Break",
-              "details": ""
+              "time": "08:30–09:00 AM",
+              "title": "Progress Submission I",
+              "details": "Video demonstrations of the projects. Breakfast for the judges, 08:00–09:00 AM",
+              "icon": ""
             },
             {
               "id": "slot-7",
-              "day": "Day 1",
+              "day": "Day 2",
               "date": "",
-              "time": "11:30 PM–06:00 AM",
-              "title": "Hackathon Session I (Contd.)",
-              "details": "Overnight development session"
+              "time": "09:00–10:00 AM",
+              "title": "Evaluation I",
+              "details": "Judges analyse the submitted videos. Snacks for the participants, 09:00–09:10 AM",
+              "icon": ""
             },
             {
               "id": "slot-8",
               "day": "Day 2",
               "date": "",
-              "time": "06:00–07:00 AM",
-              "title": "Progress Submission I",
-              "details": "Video demonstration submission"
+              "time": "10:00 AM–01:00 PM",
+              "title": "Hackathon Session II",
+              "details": "Refinement and updates",
+              "icon": ""
             },
             {
               "id": "slot-9",
               "day": "Day 2",
               "date": "",
-              "time": "07:00–08:00 AM",
-              "title": "Evaluation I",
-              "details": "Analysis of submitted videos by judges"
+              "time": "01:00–02:00 PM",
+              "title": "Lunch Break",
+              "details": "For the judges and shortlisted participants",
+              "icon": ""
             },
             {
               "id": "slot-10",
               "day": "Day 2",
               "date": "",
-              "time": "08:00–08:45 AM",
-              "title": "Breakfast Break",
-              "details": ""
+              "time": "02:00–03:00 PM",
+              "title": "Final Evaluation",
+              "details": "Teams present their PPT to the judges",
+              "icon": ""
             },
             {
               "id": "slot-11",
               "day": "Day 2",
               "date": "",
-              "time": "08:45 AM–12:00 PM",
-              "title": "Hackathon Session II",
-              "details": "Refinement and updates"
+              "time": "02:45–03:15 PM",
+              "title": "Break",
+              "details": "Judges decide the prize positions",
+              "icon": ""
             },
             {
               "id": "slot-12",
               "day": "Day 2",
               "date": "",
-              "time": "12:00–12:30 PM",
-              "title": "Final Submission",
-              "details": "Uploading final documentation"
+              "time": "03:15–03:45 PM",
+              "title": "Results",
+              "details": "Prize distribution",
+              "icon": ""
             },
             {
               "id": "slot-13",
               "day": "Day 2",
               "date": "",
-              "time": "12:30–01:30 PM",
-              "title": "Final Evaluation",
-              "details": "PPT-based evaluation"
-            },
-            {
-              "id": "slot-14",
-              "day": "Day 2",
-              "date": "",
-              "time": "01:30–02:00 PM",
-              "title": "Break",
-              "details": ""
-            },
-            {
-              "id": "slot-15",
-              "day": "Day 2",
-              "date": "",
-              "time": "02:00–02:30 PM",
-              "title": "Results",
-              "details": "Prize distribution"
-            },
-            {
-              "id": "slot-16",
-              "day": "Day 2",
-              "date": "",
-              "time": "02:30–03:00 PM",
+              "time": "03:45–04:00 PM",
               "title": "Closing Ceremony",
-              "details": "Feedback and photo session"
+              "details": "Feedback and photo session",
+              "icon": ""
             }
           ]
         }
