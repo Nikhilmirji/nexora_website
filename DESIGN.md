@@ -67,7 +67,7 @@ An event page replaces `--color-primary` and `--color-yellow` with the two colou
 Rules:
 
 - All of it sits behind content and never blocks a click, except the logos themselves.
-- It pauses when the tab is hidden, uses fewer parts on phones, and draws a still picture for people who ask their device for less motion.
+- It pauses when the tab is hidden, and on touch screens also while the page scrolls. It uses fewer parts on phones, and draws a still picture for people who ask their device for less motion.
 - The admin can turn it off under Site, and each event can choose the circuit board or plain. An event gives the lines its own two colours.
 - The board is dimmer behind the middle of the screen, where the words are, and dimmer still on phones.
 - At the top of the home page the whole board is darker, its own logos most of all, so the floating logos stand out. The light comes back bit by bit while the visitor scrolls past the first screen (`uTop`).
@@ -99,13 +99,13 @@ The tree is the signature piece of the site. Data comes from the admin panel, an
 
 When a team, faculty or founding member card wakes up, small cyan and white dots light up across its background (`Pixels.jsx`).
 
-Faculty and founding member cards only pop up: a small lift, a little larger, and the two lights of the team cards travelling round the border (`.live-ring.runs`). They never tilt or follow the cursor (`.pop` and `.pop-card` in `index.css`). On a touch screen they pop up as they pass the middle of the screen.
+Faculty and founding member cards only pop up: a small lift, a little larger, and the two lights of the team cards travelling round the border (`.live-ring.runs`). They never tilt or follow the cursor (`.pop` and `.pop-card` in `index.css`). On a touch screen a long press does it.
 
 Team cards use `LiveCard` in `src/components/LiveCard.jsx`.
 
 - The card leans towards the cursor, its photo, name and links rise off the surface, and a cyan and a yellow light travel round the border.
 - The name turns from code characters into itself each time a card wakes up. The layout does not move while it does.
-- On a touch screen the card leans under the finger, and cards light up as they pass the middle of the screen.
+- On a touch screen a long press starts the same effect at full strength, and the card then leans under the finger. Scrolling past a card or tapping it never does. All cards take this from `useHeld` in `src/lib/touch.js`.
 - Keyboard users wake a card by moving to one of its links.
 - Give any part that should rise the class `rise`, and its height with `--z`. A resting card has no 3D layers, which keeps its text sharp.
 - With "reduce motion" on, only the light remains.
@@ -114,7 +114,7 @@ Team cards use `LiveCard` in `src/components/LiveCard.jsx`.
 
 One line for the whole event. Days are yellow marks on it, never separate timelines or tabs. The visitor chooses between two views (`src/components/events/timeline`):
 
-- **Blueprint**, the default. A signal follows the scrolling and powers up each stop. The clock on a card fills when the signal arrives, and also while the card is hovered.
+- **Blueprint**, the default. A signal follows the scrolling and powers up each stop. The clock on a card fills when the signal arrives, and also while the card is hovered or held.
 - **Live Run**, in 3D. The visitor follows the signal through a city of chips built on the same circuit as the background. Cards flip up on arrival, the clock runs, and the sky goes from afternoon through the night to sunrise. The cards are ordinary HTML, so their text stays sharp.
 - Live Run is only downloaded when it is wanted, is not offered with "reduce motion" on, and falls back to Blueprint on a device without 3D graphics. It lowers its own sharpness when a device is slow.
 - The moment the signal reaches the end, Live Run goes back to Blueprint by itself, without a pause or an end card: the view rises until it looks straight down on the line, then fades into the flat timeline, which is already in place under it. Scrolling that is still under way is held back meanwhile, so Blueprint does not move as it appears. The ride has an extra stretch at its end, so a fast scroll does not shoot past it. "Skip below" and the links of the menu go where they say, and Blueprint takes over quietly above.
@@ -187,7 +187,7 @@ Every question is a socket. Choosing one plugs a cable into it, and the answer a
 | `.btn .btn-primary` | The single main action in a view |
 | `.btn .btn-ghost` | Every other action |
 | `.chip` | Status and short facts on events |
-| `.edge` | A light that runs around a card's border on hover. Wrap the card in it |
+| `.edge` | A light that runs around a card's border on hover, and while it is pressed on a touch screen. Wrap the card in it |
 | `EventSpotlight`, `EventCard` | An event as a large panel, or in a grid |
 | `EventBlocks` | All 13 kinds of event page section |
 | `PhotoWall`, `Lightbox` | Photo grids and the full-screen viewer |
@@ -214,6 +214,8 @@ Every question is a socket. Choosing one plugs a cable into it, and the answer a
 | Tree menu opening | 300 ms | ease-out |
 | Rest of the tree fading | 500 ms | ease |
 | Gliding to a branch | 1.2 s, or at once with "reduce motion" on | Lenis default |
+
+**Phones scroll first.** While a finger moves the page, nothing else may ask for the phone's strength: the background and the small endless animations wait (`isScrolling` and `[data-moving]`), sections of the home page are built while the page rests (`whenQuiet`), and there is no blurred glass. Nothing starts by itself because it scrolled into view, apart from the one-time entrances.
 
 Only move and fade things (`transform` and `opacity`). With "reduce motion" on, everything appears in place and the background holds still.
 

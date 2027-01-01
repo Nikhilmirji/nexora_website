@@ -1,7 +1,8 @@
 import { useRef } from 'react';
 import { motion, useInView, useScroll, useSpring, useTransform } from 'framer-motion';
-import { followLight } from '@/components/LiveCard';
+import { lightAt } from '@/components/LiveCard';
 import { shortDate } from '@/lib/events';
+import { useHeld } from '@/lib/touch';
 import { lengthText } from '@/lib/schedule';
 
 /** How far down the screen the signal on the line is. A stop is powered once it has come this far up. */
@@ -28,6 +29,7 @@ function Slot({ slot, left }) {
   const node = useRef(null);
   const on = useInView(node, { margin: `1000000px 0px -${100 - HEAD}% 0px` });
   const Icon = slot.icon;
+  const [held, events] = useHeld(lightAt);
   return (
     <li className="slot" data-on={on ? '' : undefined} data-side={left ? 'left' : 'right'}>
       <span ref={node} className="slot-node" aria-hidden="true"><Icon size={20} /></span>
@@ -40,8 +42,9 @@ function Slot({ slot, left }) {
         viewport={{ once: true, margin: '-40px' }}
         transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
         className={left ? 'md:col-start-1 md:row-start-1' : 'md:col-start-3 md:row-start-1'}
+        {...events}
       >
-        <div className="slot-card flex items-center gap-4 p-4 sm:p-5" onPointerMove={followLight}>
+        <div className="slot-card flex items-center gap-4 p-4 sm:p-5" data-up={held ? '' : undefined}>
           {slot.start !== null && <Dial start={slot.start} end={slot.end} />}
           <div className="min-w-0 flex-1">
             {slot.time && (

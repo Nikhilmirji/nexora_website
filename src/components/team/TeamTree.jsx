@@ -1,5 +1,6 @@
-import { useCallback, useLayoutEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { motion, useInView, useReducedMotion } from 'framer-motion';
+import { touchOnly } from '@/lib/touch';
 import { GraduationCap } from 'lucide-react';
 import { iconFor } from '@/lib/icons';
 import { MAIN } from '@/lib/team';
@@ -131,6 +132,7 @@ function measure(root) {
 /** `focus` is the part chosen in the menu, a domain or MAIN. Everything else steps back. */
 export default function TeamTree({ tree, focus }) {
   const rootRef = useRef(null);
+  const linesRef = useRef(null);
   const [width, setWidth] = useState(0);
   const [drawing, setDrawing] = useState({ lines: [], height: 0 });
   const [active, setActive] = useState(null);
@@ -158,13 +160,35 @@ export default function TeamTree({ tree, focus }) {
     return () => watch.disconnect();
   }, [redraw, tree, card, perLine]);
 
+  // The signals move in a picture as tall as the whole tree. On a touch screen they wait while the page moves.
+  useEffect(() => {
+    if (!touchOnly()) return;
+    const picture = linesRef.current;
+    let near = false;
+    let timer = 0;
+    const go = () => { if (near) picture.unpauseAnimations(); };
+    const onScroll = () => {
+      if (!picture.animationsPaused()) picture.pauseAnimations();
+      clearTimeout(timer);
+      timer = setTimeout(go, 200);
+    };
+    const watch = new IntersectionObserver(([entry]) => { near = entry.isIntersecting; if (near) onScroll(); else picture.pauseAnimations(); });
+    watch.observe(rootRef.current);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => {
+      clearTimeout(timer);
+      watch.disconnect();
+      window.removeEventListener('scroll', onScroll);
+    };
+  }, []);
+
   const chosen = (line) => (focus === MAIN ? line.id === 'top' && !line.trunk : line.id === focus);
   const part = (id) => `transition-opacity duration-500 ${focus && focus !== id ? 'opacity-15' : ''}`;
 
   let step = 0;
   return (
     <div ref={rootRef} className="relative" style={{ visibility: width ? 'visible' : 'hidden' }}>
-      <svg className="pointer-events-none absolute inset-0 overflow-visible" width="100%" height={drawing.height} aria-hidden="true">
+      <svg ref={linesRef} className="pointer-events-none absolute inset-0 overflow-visible" width="100%" height={drawing.height} aria-hidden="true">
         {/* A dark edge under every line keeps it apart from the circuit in the background. */}
         {drawing.lines.filter((l) => !l.pulse).map((line, i) => (
           <motion.path

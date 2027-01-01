@@ -3,6 +3,7 @@ import { useLocation, useNavigationType } from 'react-router-dom';
 import Hero from '@/components/Hero';
 import About from '@/components/About';
 import { positions } from '@/lib/scroll';
+import { touchOnly, whenQuiet } from '@/lib/touch';
 
 const HomeSections = lazy(() => import('./HomeSections'));
 
@@ -28,7 +29,10 @@ class Guard extends Component {
   }
 }
 
-/** The first screen loads on its own. The sections below it follow when the visitor starts to scroll. */
+/**
+ * The first screen loads on its own. The sections below it follow when the visitor starts to scroll.
+ * On a phone that moment belongs to the finger, so they come a little earlier, once the page is quiet.
+ */
 export default function Home() {
   const { hash, key } = useLocation();
   const type = useNavigationType();
@@ -49,7 +53,9 @@ export default function Home() {
     if (place.current) watch.observe(place.current);
     window.addEventListener('scroll', onScroll, { passive: true });
     window.addEventListener('keydown', onKey);
+    const callOff = touchOnly() ? whenQuiet(start, 700) : () => {};
     return () => {
+      callOff();
       watch.disconnect();
       window.removeEventListener('scroll', onScroll);
       window.removeEventListener('keydown', onKey);

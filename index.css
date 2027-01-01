@@ -178,6 +178,17 @@ html.lenis, html.lenis body {
     mask-image: linear-gradient(to bottom, var(--melt)), linear-gradient(to top, var(--melt)), linear-gradient(to right, var(--melt-side)), linear-gradient(to left, var(--melt-side));
     mask-composite: intersect;
   }
+  /* Without the side fades one gradient does the same. Phones would have to keep four masks as tall as the tree. */
+  @media (max-width: 1023px) {
+    .quiet-circuit::before {
+      --m: min(26rem, 50%);
+      --full: color-mix(in srgb, var(--color-bg-dark) 72%, transparent);
+      mask-image: none;
+      background: linear-gradient(to bottom,
+        transparent, color-mix(in srgb, var(--full) 3%, transparent) calc(var(--m) * 0.115), color-mix(in srgb, var(--full) 12%, transparent) calc(var(--m) * 0.23), color-mix(in srgb, var(--full) 30%, transparent) calc(var(--m) * 0.385), color-mix(in srgb, var(--full) 55%, transparent) calc(var(--m) * 0.54), color-mix(in srgb, var(--full) 80%, transparent) calc(var(--m) * 0.69), color-mix(in srgb, var(--full) 95%, transparent) calc(var(--m) * 0.846), var(--full) var(--m),
+        var(--full) calc(100% - var(--m)), color-mix(in srgb, var(--full) 95%, transparent) calc(100% - var(--m) * 0.846), color-mix(in srgb, var(--full) 80%, transparent) calc(100% - var(--m) * 0.69), color-mix(in srgb, var(--full) 55%, transparent) calc(100% - var(--m) * 0.54), color-mix(in srgb, var(--full) 30%, transparent) calc(100% - var(--m) * 0.385), color-mix(in srgb, var(--full) 12%, transparent) calc(100% - var(--m) * 0.23), color-mix(in srgb, var(--full) 3%, transparent) calc(100% - var(--m) * 0.115), transparent);
+    }
+  }
   @media (min-width: 1024px) {
     .quiet-circuit {
       --melt-side: transparent, rgb(0 0 0 / 0.05) 2%, rgb(0 0 0 / 0.18) 5%, rgb(0 0 0 / 0.4) 9%, rgb(0 0 0 / 0.65) 13%, rgb(0 0 0 / 0.87) 18%, rgb(0 0 0 / 0.97) 23%, #000 28%;
@@ -274,7 +285,10 @@ html.lenis, html.lenis body {
   opacity: 0;
   transition: opacity 0.35s;
 }
-.edge:hover::before, .edge:focus-within::before { opacity: 1; animation: edge-run 3.5s linear infinite; }
+/* A finger has no hover. Pressing counts there, and ends as soon as the finger starts to scroll. */
+@media (hover: hover) { .edge:hover::before { opacity: 1; animation: edge-run 3.5s linear infinite; } }
+@media (hover: none) { .edge:active::before { opacity: 1; animation: edge-run 3.5s linear infinite; } }
+.edge:is(:focus-visible, :has(:focus-visible))::before { opacity: 1; animation: edge-run 3.5s linear infinite; }
 
 /* Cards that answer to the pointer (LiveCard). --on goes from 0 to 1 while a card is awake,
    --mx and --my follow the pointer. Parts with "rise" float up by --z.
@@ -295,10 +309,11 @@ html.lenis, html.lenis body {
   mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
 }
 
-/* Faculty and founding member cards pop up, and nothing else. The hover is on the outer box, which
-   never moves, so the card cannot slip away from the cursor and flicker. */
+/* Faculty and founding member cards pop up, and nothing else. data-up comes from useHeld (src/lib/touch.js):
+   the cursor is on the card, or a finger rests on it. It is on the outer box, which never moves, so the
+   card cannot slip away from the cursor and flicker. */
 .pop-card { transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.25s, box-shadow 0.35s; }
-.pop:is(:hover, :has(:focus-visible), [data-up]) .pop-card {
+.pop:is(:has(:focus-visible), [data-up]) .pop-card {
   transform: translateY(-10px) scale(1.05);
   border-color: color-mix(in srgb, var(--color-primary) 22%, transparent);
   box-shadow: 0 22px 45px -12px rgba(0, 0, 0, 0.7), 0 0 32px -6px color-mix(in srgb, var(--color-primary) 35%, transparent);
@@ -311,13 +326,12 @@ html.lenis, html.lenis body {
   padding: 3px;
   background: conic-gradient(from var(--edge), transparent 20deg, var(--color-primary) 128deg, #fff 134deg, transparent 138deg, transparent 200deg, var(--color-yellow) 308deg, #fff 314deg, transparent 318deg);
 }
-:is(.live-card[data-live], .pop:is(:hover, :has(:focus-visible), [data-up])) .live-ring.runs { animation: edge-run 2.6s linear infinite; }
+:is(.live-card[data-live], .pop:is(:has(:focus-visible), [data-up])) .live-ring.runs { animation: edge-run 2.6s linear infinite; }
 
 /* On the timeline cards the light goes with the cursor (followLight in LiveCard.jsx). */
 .live-ring { transition: opacity 0.3s; }
 .live-card .live-ring { transition: none; }
-:is(.pop, .slot-card):is(:hover, :has(:focus-visible)) { --on: 1; }
-.pop[data-up] { --on: 1; }
+:is(.pop, .slot-card):is([data-up], :has(:focus-visible)) { --on: 1; }
 
 /* The flat view of an event timeline (timeline/Blueprint.jsx). A stop is powered (data-on) once the
    signal on the line has reached it. */
@@ -339,12 +353,12 @@ html.lenis, html.lenis body {
 .slot[data-on] .slot-wire .lit, .slot[data-on] .slot-dial .span { stroke-dashoffset: 0; }
 .slot[data-on] .slot-card { border-color: color-mix(in srgb, var(--color-primary) 38%, transparent); transition-delay: 0s, 0.3s, 0s, 0s; }
 /* The card under the cursor comes forward, and the others step back. */
-.slots:has(.slot-card:hover) .slot-card:not(:hover) { filter: brightness(0.55); }
-.slot-card:hover { transform: translateY(-5px) scale(1.025); box-shadow: 0 22px 45px -14px rgba(0, 0, 0, 0.8), 0 0 34px -8px color-mix(in srgb, var(--color-primary) 40%, transparent); }
-.slot:has(.slot-card:hover) .slot-node { scale: 1.14; background: var(--color-primary); color: var(--ink, #02093d); }
-.slot:has(.slot-card:hover) .pulse { opacity: 1; animation: slot-pulse 0.75s linear infinite; }
+.slots:has(.slot-card[data-up]) .slot-card:not([data-up]) { filter: brightness(0.55); }
+.slot-card[data-up] { transform: translateY(-5px) scale(1.025); box-shadow: 0 22px 45px -14px rgba(0, 0, 0, 0.8), 0 0 34px -8px color-mix(in srgb, var(--color-primary) 40%, transparent); }
+.slot:has(.slot-card[data-up]) .slot-node { scale: 1.14; background: var(--color-primary); color: var(--ink, #02093d); }
+.slot:has(.slot-card[data-up]) .pulse { opacity: 1; animation: slot-pulse 0.75s linear infinite; }
 /* Its clock is full while the cursor is on it, also when the signal has not come that far yet. */
-.slot-card:hover .slot-dial .span { stroke-dashoffset: 0; stroke-width: 4; transition-delay: 0s; }
+.slot-card[data-up] .slot-dial .span { stroke-dashoffset: 0; stroke-width: 4; transition-delay: 0s; }
 @keyframes slot-pulse { to { stroke-dashoffset: -1; } }
 @media (min-width: 768px) {
   .slot { grid-template-columns: 1fr 44px 1fr; column-gap: 44px; }
@@ -477,6 +491,19 @@ html.lenis, html.lenis body {
 @keyframes marquee { to { transform: translateX(-50%); } }
 .marquee { animation: marquee var(--marquee-time, 40s) linear infinite; }
 .marquee:hover, .marquee:focus-within { animation-play-state: paused; }
+
+/* Touch screens. Blurred glass has to be worked out again for every picture while the page moves, so it is
+   plain and a little darker here. Cards can be held (useHeld) without the phone selecting their text. */
+@media (hover: none) {
+  .glass { background: color-mix(in srgb, var(--color-surface) 88%, transparent); -webkit-backdrop-filter: none; backdrop-filter: none; }
+  .menu-bar { background: rgba(8, 8, 28, 0.94); -webkit-backdrop-filter: none; backdrop-filter: none; }
+  .live-card, .pop, .slot-card { touch-action: pan-y pinch-zoom; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+  :is(.live-card, .pop, .slot-card) img { -webkit-user-drag: none; }
+  :is(.live-card, .pop, .slot-card) a { -webkit-touch-callout: default; }
+  .lenis.lenis-locked { overflow: hidden; }
+  /* Endless decoration waits while the page moves, and goes on from where it was. */
+  [data-moving] :is(.marquee, .caret, .folder-ring, .shimmer-pill, .map-pulse, .faq-cable-pulse, .live-ring) { animation-play-state: paused !important; }
+}
 
 @media (prefers-reduced-motion: reduce) {
   .marquee, .caret, .edge::before, .folder-ring, .shimmer-pill { animation: none !important; }
