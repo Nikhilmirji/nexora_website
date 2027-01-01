@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T08:58:06.811Z",
+  "updatedAt": "2027-01-01T09:55:39.578Z",
   "settings": {
     "subtitle": "Vibe Coding Club of NMIT",
     "prompts": [
@@ -873,9 +873,307 @@
   ],
   "gallery": [
     {
+      "id": "vibe-thon-2026",
+      "title": "Vibe-thon 2026",
+      "slug": "vibe-thon-2026",
+      "date": "2026-05-02",
+      "description": "",
+      "published": true,
+      "photos": [
+        {
+          "id": "vt-1",
+          "image": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798797325/nexora/gallery/vibe-thon-2026-nexora-team-with-judges-a-9cb8a829fa.jpg",
+            "publicId": "nexora/gallery/vibe-thon-2026-nexora-team-with-judges-a-9cb8a829fa",
+            "width": 2600,
+            "height": 1950,
+            "alt": ""
+          },
+          "caption": "",
+          "featured": true
+        },
+        {
+          "id": "vt-2",
+          "image": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798797325/nexora/gallery/vibe-thon-2026-host-2-fe21e5f246.jpg",
+            "publicId": "nexora/gallery/vibe-thon-2026-host-2-fe21e5f246",
+            "width": 1958,
+            "height": 2600,
+            "alt": ""
+          },
+          "caption": "",
+          "featured": true
+        },
+        {
+          "id": "vt-3",
+          "image": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798797327/nexora/gallery/vibe-thon-2026-host-1-1068ef1ebb.jpg",
+            "publicId": "nexora/gallery/vibe-thon-2026-host-1-1068ef1ebb",
+            "width": 1958,
+            "height": 2600,
+            "alt": ""
+          },
+          "caption": "",
+          "featured": false
+        },
+        {
+          "id": "vt-4",
+          "image": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798797326/nexora/gallery/vibe-thon-2026-host-3-6ae7e34e37.jpg",
+            "publicId": "nexora/gallery/vibe-thon-2026-host-3-6ae7e34e37",
+            "width": 1958,
+            "height": 2600,
+            "alt": ""
+          },
+          "caption": "",
+          "featured": false
+        },
+        {
+          "id": "vt-5",
+          "image": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798797327/nexora/gallery/vibe-thon-2026-host-4-f0512e97ca.jpg",
+            "publicId": "nexora/gallery/vibe-thon-2026-host-4-f0512e97ca",
+            "width": 1163,
+            "height": 2600,
+            "alt": ""
+          },
+          "caption": "",
+          "featured": false
+        },
+        {
+          "id": "vt-6",
+          "image": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798797327/nexora/gallery/vibe-thon-2026-host-5-b925f47856.jpg",
+            "publicId": "nexora/gallery/vibe-thon-2026-host-5-b925f47856",
+            "width": 1163,
+            "height": 2600,
+            "alt": ""
+          },
+          "caption": "",
+          "featured": false
+        },
+        {
+          "id": "vt-7",
+          "image": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798797328/nexora/gallery/vibe-thon-2026-teams-building-in-the-lab-5971d7589c.jpg",
+            "publicId": "nexora/gallery/vibe-thon-2026-teams-building-in-the-lab-5971d7589c",
+            "width": 2600,
+            "height": 1950,
+            "alt": ""
+          },
+          "caption": "",
+          "featured": true
+        },
+        {
+          "id": "vt-8",
+          "image": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798797330/nexora/gallery/vibe-thon-2026-teams-building-other-side-9df3c713fa.jpg",
+            "publicId": "nexora/gallery/vibe-thon-2026-teams-building-other-side-9df3c713fa",
+            "width": 2600,
+            "height": 1950,
+            "alt": ""
+          },
+          "caption": "",
+          "featured": false
+        },
+        {
+          "id": "vt-9",
+          "image": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798797328/nexora/gallery/vibe-thon-2026-vibe-a-thon-shirt-at-the--b631627657.jpg",
+            "publicId": "nexora/gallery/vibe-thon-2026-vibe-a-thon-shirt-at-the--b631627657",
+            "width": 1950,
+            "height": 2600,
+            "alt": ""
+          },
+          "caption": "",
+          "featured": false
+        },
+        {
+          "id": "vt-10",
+          "image": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798797329/nexora/gallery/vibe-thon-2026-audience-in-the-hall-7498d06c6a.jpg",
+            "publicId": "nexora/gallery/vibe-thon-2026-audience-in-the-hall-7498d06c6a",
+            "width": 1950,
+            "height": 2600,
+            "alt": ""
+          },
+          "caption": "",
+          "featured": false
+        },
+        {
+          "id": "vt-11",
+          "image": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798797329/nexora/gallery/vibe-thon-2026-speech-1-5cffc8923b.jpg",
+            "publicId": "nexora/gallery/vibe-thon-2026-speech-1-5cffc8923b",
+            "width": 1950,
+            "height": 2600,
+            "alt": ""
+          },
+          "caption": "",
+          "featured": false
+        },
+        {
+          "id": "vt-12",
+          "image": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798797330/nexora/gallery/vibe-thon-2026-speech-2-099afdfd35.jpg",
+            "publicId": "nexora/gallery/vibe-thon-2026-speech-2-099afdfd35",
+            "width": 1950,
+            "height": 2600,
+            "alt": ""
+          },
+          "caption": "",
+          "featured": false
+        },
+        {
+          "id": "vt-13",
+          "image": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798797330/nexora/gallery/vibe-thon-2026-guests-applauding-c25a8bbe62.jpg",
+            "publicId": "nexora/gallery/vibe-thon-2026-guests-applauding-c25a8bbe62",
+            "width": 1950,
+            "height": 2600,
+            "alt": ""
+          },
+          "caption": "",
+          "featured": false
+        },
+        {
+          "id": "vt-14",
+          "image": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798797331/nexora/gallery/vibe-thon-2026-memento-for-a-judge-b768c1128f.jpg",
+            "publicId": "nexora/gallery/vibe-thon-2026-memento-for-a-judge-b768c1128f",
+            "width": 1950,
+            "height": 2600,
+            "alt": ""
+          },
+          "caption": "",
+          "featured": false
+        },
+        {
+          "id": "vt-15",
+          "image": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798797332/nexora/gallery/vibe-thon-2026-winner-cd0eacb0d3.jpg",
+            "publicId": "nexora/gallery/vibe-thon-2026-winner-cd0eacb0d3",
+            "width": 2600,
+            "height": 1950,
+            "alt": ""
+          },
+          "caption": "",
+          "featured": true
+        },
+        {
+          "id": "vt-16",
+          "image": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798797332/nexora/gallery/vibe-thon-2026-first-runner-up-1e2aff541d.jpg",
+            "publicId": "nexora/gallery/vibe-thon-2026-first-runner-up-1e2aff541d",
+            "width": 2600,
+            "height": 1950,
+            "alt": ""
+          },
+          "caption": "",
+          "featured": false
+        },
+        {
+          "id": "vt-17",
+          "image": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798797332/nexora/gallery/vibe-thon-2026-second-runner-up-c378013d22.jpg",
+            "publicId": "nexora/gallery/vibe-thon-2026-second-runner-up-c378013d22",
+            "width": 2600,
+            "height": 1950,
+            "alt": ""
+          },
+          "caption": "",
+          "featured": false
+        },
+        {
+          "id": "vt-18",
+          "image": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798797333/nexora/gallery/vibe-thon-2026-ai-and-automation-winner-d1a6346efa.jpg",
+            "publicId": "nexora/gallery/vibe-thon-2026-ai-and-automation-winner-d1a6346efa",
+            "width": 2600,
+            "height": 1950,
+            "alt": ""
+          },
+          "caption": "",
+          "featured": false
+        },
+        {
+          "id": "vt-19",
+          "image": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798797334/nexora/gallery/vibe-thon-2026-healthcare-and-social-imp-3d8d20f835.jpg",
+            "publicId": "nexora/gallery/vibe-thon-2026-healthcare-and-social-imp-3d8d20f835",
+            "width": 2600,
+            "height": 1950,
+            "alt": ""
+          },
+          "caption": "",
+          "featured": false
+        },
+        {
+          "id": "vt-20",
+          "image": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798797334/nexora/gallery/vibe-thon-2026-fintech-and-digital-econo-63ec80fa81.jpg",
+            "publicId": "nexora/gallery/vibe-thon-2026-fintech-and-digital-econo-63ec80fa81",
+            "width": 2600,
+            "height": 1950,
+            "alt": ""
+          },
+          "caption": "",
+          "featured": false
+        },
+        {
+          "id": "vt-21",
+          "image": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798797335/nexora/gallery/vibe-thon-2026-open-innovation-winner-b1ba238b21.jpg",
+            "publicId": "nexora/gallery/vibe-thon-2026-open-innovation-winner-b1ba238b21",
+            "width": 2600,
+            "height": 1950,
+            "alt": ""
+          },
+          "caption": "",
+          "featured": false
+        },
+        {
+          "id": "vt-22",
+          "image": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798797334/nexora/gallery/vibe-thon-2026-sustainability-and-smart--78b42e95e1.jpg",
+            "publicId": "nexora/gallery/vibe-thon-2026-sustainability-and-smart--78b42e95e1",
+            "width": 2600,
+            "height": 1950,
+            "alt": ""
+          },
+          "caption": "",
+          "featured": false
+        },
+        {
+          "id": "vt-23",
+          "image": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798797335/nexora/gallery/vibe-thon-2026-judges-and-faculty-1543b06a96.jpg",
+            "publicId": "nexora/gallery/vibe-thon-2026-judges-and-faculty-1543b06a96",
+            "width": 2600,
+            "height": 1950,
+            "alt": ""
+          },
+          "caption": "",
+          "featured": true
+        },
+        {
+          "id": "vt-24",
+          "image": {
+            "url": "https://res.cloudinary.com/corjqmhq/image/upload/v1798797335/nexora/gallery/vibe-thon-2026-after-the-event-bfc3d12789.jpg",
+            "publicId": "nexora/gallery/vibe-thon-2026-after-the-event-bfc3d12789",
+            "width": 1950,
+            "height": 2600,
+            "alt": ""
+          },
+          "caption": "",
+          "featured": false
+        }
+      ]
+    },
+    {
       "id": "highlights",
-      "title": "Event Highlights",
-      "slug": "event-highlights",
+      "title": "Inauguration ceremony",
+      "slug": "inauguration-ceremony",
       "date": "",
       "description": "Moments from Nexora sessions and events.",
       "published": true,
@@ -902,7 +1200,7 @@
             "alt": ""
           },
           "caption": "",
-          "featured": true
+          "featured": false
         },
         {
           "id": "hl-3",
@@ -914,7 +1212,7 @@
             "alt": ""
           },
           "caption": "",
-          "featured": true
+          "featured": false
         },
         {
           "id": "hl-4",
@@ -926,7 +1224,7 @@
             "alt": ""
           },
           "caption": "",
-          "featured": true
+          "featured": false
         },
         {
           "id": "hl-5",
@@ -950,7 +1248,7 @@
             "alt": ""
           },
           "caption": "",
-          "featured": true
+          "featured": false
         },
         {
           "id": "hl-7",
@@ -962,7 +1260,7 @@
             "alt": ""
           },
           "caption": "",
-          "featured": true
+          "featured": false
         }
       ]
     }
