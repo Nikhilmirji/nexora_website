@@ -1,0 +1,36 @@
+rules_version = '2';
+
+// The live site has no private key, so these rules are what protects the content.
+// Visitors get one document: the copy of what is published. Everything else needs the
+// sign-in of an admin, and who is one can only be changed in the Firebase console.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isAdmin() {
+      return request.auth != null && exists(/databases/$(database)/documents/admins/$(request.auth.uid));
+    }
+
+    // What visitors may see, and the public key of the sign-in service.
+    match /live/site {
+      allow get: if true;
+      allow write: if isAdmin();
+    }
+    match /live/sign-in {
+      allow get: if true;
+    }
+
+    // The content, drafts included.
+    match /{section}/{entry} {
+      allow read, write: if section in ['site', 'teams', 'gallery', 'events', 'posts'] && isAdmin();
+    }
+
+    // The Cloudinary keys, for uploading photos.
+    match /private/keys {
+      allow get: if isAdmin();
+    }
+
+    // Lets the site check whether the person who signed in is an admin.
+    match /admins/{uid} {
+      allow get: if request.auth != null && request.auth.uid == uid;
+    }
+  }
+}

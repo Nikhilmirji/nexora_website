@@ -1,63 +1,62 @@
-import { useEffect } from 'react';
-import LightRays from './components/LightRays';
-import Navbar from './components/Navbar';
-import Hero from './components/Hero';
-import About from './components/About';
-import Sponsors from './components/Sponsors';
-import Events from './components/Events';
-import FAQs from './components/FAQs';
-import Contact from './components/Contact';
-import SmoothScrolling from './components/SmoothScrolling';
+import { Suspense, lazy } from 'react';
+import { BrowserRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom';
+import { MotionConfig } from 'framer-motion';
+import { ContentProvider } from './lib/content';
+import SiteLayout from './components/SiteLayout';
+import Home from './pages/Home';
+import { Boot, LoadProblem, PageLoading } from './components/Boot';
 
-function App() {
-  useEffect(() => {
-    // Add a small delay to ensure all components and the smooth scroller (Lenis) are fully ready
-    const timer = setTimeout(() => {
-      const eventsSection = document.getElementById('events');
-      if (eventsSection) {
-        eventsSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      }
-    }, 500);
+// Only downloaded when somebody opens them.
+const AdminApp = lazy(() => import('./admin/AdminApp'));
+const EventsPage = lazy(() => import('./pages/EventsPage'));
+const EventSite = lazy(() => import('./pages/EventSite'));
+const GalleryPage = lazy(() => import('./pages/GalleryPage'));
+const TeamPage = lazy(() => import('./pages/TeamPage'));
+const SponsorsPage = lazy(() => import('./pages/SponsorsPage'));
+const BlogPage = lazy(() => import('./pages/BlogPage'));
+const PostPage = lazy(() => import('./pages/PostPage'));
 
-    return () => clearTimeout(timer);
-  }, []);
+const ADMIN = '/nexoraadmin';
 
+function Pages() {
+  const { pathname } = useLocation();
+  if (/^\/nexora(%20|\+|-|_)?admin(\/|$)/i.test(pathname)) {
+    if (!pathname.startsWith(ADMIN)) return <Navigate to={ADMIN} replace />;
+    return (
+      <Suspense fallback={<Boot />}>
+        <AdminApp />
+      </Suspense>
+    );
+  }
   return (
-    <SmoothScrolling>
-      <div className="relative w-full min-h-screen bg-bg-dark">
-        {/* WebGL LightRays Background - fixed, fullscreen, behind everything */}
-        <div className="fixed inset-0 z-0 pointer-events-none">
-          <LightRays
-            raysOrigin="top-center"
-            raysColor="#00f0ff"
-            raysSpeed={0.6}
-            lightSpread={1.2}
-            rayLength={2.5}
-            pulsating={true}
-            fadeDistance={1.2}
-            saturation={1.0}
-            followMouse={true}
-            mouseInfluence={0.08}
-            noiseAmount={0.02}
-            distortion={0.3}
-          />
-        </div>
-
-        {/* Content layer above background */}
-        <div className="relative z-10 w-full">
-          <Navbar />
-          <main className="w-full">
-            <Hero />
-            <About />
-            <Sponsors />
-            <Events />
-            <FAQs />
-            <Contact />
-          </main>
-        </div>
-      </div>
-    </SmoothScrolling>
+    <ContentProvider fallback={({ failed, retry }) => (failed ? <LoadProblem onRetry={retry} /> : <Boot />)}>
+      <SiteLayout>
+        <Suspense fallback={<PageLoading />}>
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/events" element={<EventsPage />} />
+            <Route path="/gallery" element={<GalleryPage />} />
+            <Route path="/gallery/:slug" element={<GalleryPage />} />
+            <Route path="/team" element={<TeamPage />} />
+            <Route path="/team/:year" element={<TeamPage />} />
+            <Route path="/sponsors" element={<SponsorsPage />} />
+            <Route path="/blog" element={<BlogPage />} />
+            <Route path="/blog/:slug" element={<PostPage />} />
+            <Route path="/:slug" element={<EventSite />} />
+            <Route path="*" element={<EventSite />} />
+          </Routes>
+        </Suspense>
+      </SiteLayout>
+    </ContentProvider>
   );
 }
 
-export default App;
+export default function App() {
+  return (
+    <MotionConfig reducedMotion="user">
+      <BrowserRouter>
+        <Pages />
+      </BrowserRouter>
+    </MotionConfig>
+  );
+}
